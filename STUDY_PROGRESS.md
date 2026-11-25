@@ -23,8 +23,10 @@
     cấu trúc ContentProvider (Transport/Proxy, ContentProviderConnection stable/unstable, ContentService) ·
     thread-safe là gì · `file://` bị chặn ở đâu (`Intent.prepareToLeaveProcess` → StrictMode)
 - **Ngày 2 (đang học)**: Chương 11 phần còn lại, từ 11.6
-  - Đã học: Q20 MessageQueue ngủ/thức (epoll, eventfd) · Q21 sync barrier
-  - **Câu tiếp theo: Q22**: IdleHandler.
+  - Đã học: 
+    - 11.6 Handler/Looper: Q20 MessageQueue ngủ/thức · Q21 sync barrier · Q22 IdleHandler · Q23 Handler leak
+    - 11.7 Kotlin Coroutines & Flow: Q24 `suspend` biên dịch · Q25 Job vs SupervisorJob · Q26 Dispatchers & Thread Pool · Q27 StateFlow vs SharedFlow
+  - **Câu tiếp theo: 11.8 Jetpack - Q28**: ViewModel sống sót config change bằng cơ chế nào?
 
 ## Quiz cuối chương
 
