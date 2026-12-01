@@ -26,7 +26,10 @@
   - Đã học: 
     - 11.6 Handler/Looper: Q20 MessageQueue ngủ/thức · Q21 sync barrier · Q22 IdleHandler · Q23 Handler leak
     - 11.7 Kotlin Coroutines & Flow: Q24 `suspend` biên dịch · Q25 Job vs SupervisorJob · Q26 Dispatchers & Thread Pool · Q27 StateFlow vs SharedFlow
-  - **Câu tiếp theo: 11.8 Jetpack - Q28**: ViewModel sống sót config change bằng cơ chế nào?
+    - 11.8 Jetpack: Q28 ViewModel sống sót config change · Q29 LiveData postValue / repeatOnLifecycle · Q30 Room Flow InvalidationTracker · Q31 WorkManager guaranteed execution
+    - 11.9 View rendering: Q32 Từ `invalidate()/requestLayout()` đến pixel trên TV · Q33 UI thread rảnh mà vẫn jank · Q34 "Double Taxation" · Q35 Overdraw khi phát video (SurfaceView vs TextureView)
+    - 11.10 Jetpack Compose: Q36 Compose compiler biến `@Composable` thành gì (SlotTable, gap buffer, `$composer`, `$changed`)
+  - **Câu tiếp theo: 11.10 - Q37**: Hệ thống Stability (@Stable, @Immutable, Unstable, tại sao `List<T>` là Unstable)?
 
 ## Quiz cuối chương
 
