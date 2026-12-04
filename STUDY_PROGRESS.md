@@ -22,15 +22,21 @@
   - Câu hỏi phụ đã giải thích thêm: AMS vs ATMS · truyền fd qua binder (`BINDER_TYPE_FD`) ·
     cấu trúc ContentProvider (Transport/Proxy, ContentProviderConnection stable/unstable, ContentService) ·
     thread-safe là gì · `file://` bị chặn ở đâu (`Intent.prepareToLeaveProcess` → StrictMode)
-- **Ngày 2 (đang học)**: Chương 11 phần còn lại, từ 11.6
+- **Ngày 2 (xong)**: Chương 11 phần còn lại, mục 11.6 → 11.12, **Q20 → Q46** (hết Chương 11)
   - Đã học: 
     - 11.6 Handler/Looper: Q20 MessageQueue ngủ/thức · Q21 sync barrier · Q22 IdleHandler · Q23 Handler leak
     - 11.7 Kotlin Coroutines & Flow: Q24 `suspend` biên dịch · Q25 Job vs SupervisorJob · Q26 Dispatchers & Thread Pool · Q27 StateFlow vs SharedFlow
     - 11.8 Jetpack: Q28 ViewModel sống sót config change · Q29 LiveData postValue / repeatOnLifecycle · Q30 Room Flow InvalidationTracker · Q31 WorkManager guaranteed execution
     - 11.9 View rendering: Q32 Từ `invalidate()/requestLayout()` đến pixel trên TV · Q33 UI thread rảnh mà vẫn jank · Q34 "Double Taxation" · Q35 Overdraw khi phát video (SurfaceView vs TextureView)
-    - 11.10 Jetpack Compose: Q36 Compose compiler biến `@Composable` thành gì (SlotTable, gap buffer, `$composer`, `$changed`)
-  - **Câu tiếp theo: 11.10 - Q37**: Hệ thống Stability (@Stable, @Immutable, Unstable, tại sao `List<T>` là Unstable)?
+    - 11.10 Jetpack Compose: Q36 Compose compiler biến `@Composable` thành gì (SlotTable, gap buffer, `$composer`, `$changed`) · Q37 Stability (`@Stable`, `@Immutable`, `Unstable`, `List<T>`, strong skipping) · Q38 Side effects (`LaunchedEffect`, `rememberCoroutineScope`, `SideEffect`, `DisposableEffect`) · Q39 Animation focus scale không gây recomposition (`graphicsLayer`, `offset {}`)
+    - 11.11 ANR & Memory leak: Q40 Các loại ANR & timeout (A14) · Q41 LeakCanary hoạt động thế nào · Q42 Leak đặc thù TV
+    - 11.12 Android TV app: Q43 D-pad `FocusFinder` (`13×major² + minor²`) · Q44 Leanback (`Presenter`, `ArrayObjectAdapter`, `ItemBridgeAdapter`, GridView alignment) · Q45 Launcher (HOME) cho Android TV (`HOME` + `DEFAULT`, `DavidLauncher`, `PreviewPrograms`) · Q46 TIF overlay view (`TYPE_APPLICATION_MEDIA_OVERLAY`)
+- **Ngày 3 (đang học)**: Chương 12 — Framework: ATMS/AMS & Process (`12_Framework_AMS_ATMS_Process.md`)
+  - Đã học:
+    - 12.1 Luồng `startActivity()` end-to-end: sơ đồ tổng quan + Q1 Vì sao phải đi qua `Instrumentation`
+  - **Câu tiếp theo: 12.1 - Q2**: `ActivityStarter` làm gì?
 
 ## Quiz cuối chương
 
-- Chương 11: chưa làm (làm sau khi học hết chương; có thể làm mini-quiz Ngày 1 nếu muốn).
+- Chương 11: tạm bỏ qua (đã học xong Q1 → Q46, có thể quay lại làm quiz sau).
+- Chương 12: chưa làm (đang học).
